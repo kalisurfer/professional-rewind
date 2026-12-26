@@ -19,7 +19,7 @@ Install Inkscape, Liberation Sans fonts, fontconfig and Python using your packag
 
 Install Inkscape from its official distribution and Liberation Sans Regular/Bold from a trusted font distribution. Install the fonts system-wide or for the current user so Inkscape uses them. Use `--inkscape PATH` if the binary is not on PATH. Pass `--font-bold PATH --font-regular PATH` when fontconfig is absent. Those arguments select the measurement fonts; they do not install them for Inkscape. The font must also be installed where Inkscape resolves it.
 
-Use the pinned Python dependencies with Python 3.12. The package was tested in Linux only. The macOS/Windows setup, fresh installation from a package index, and other renderer/font versions were not exercised. Antialiasing can differ between platforms even when layout and content are equal.
+Use the pinned Python dependencies with Python 3.11 or later (Pillow 13.0.0 requires at least 3.11); 3.12 is the tested version. The package was tested in Linux only. The macOS/Windows setup, fresh installation from a package index, and other renderer/font versions were not exercised. Antialiasing can differ between platforms even when layout and content are equal.
 
 ## ChatGPT execution environment
 

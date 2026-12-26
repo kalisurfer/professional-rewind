@@ -1,6 +1,6 @@
 # Publish the reusable package to GitHub
 
-These instructions are for the package owner after completing a rights/licensing and privacy review. The initial package has no public repository, deployment or license grant. Design inspiration credit must remain intact. No real review content, personal voice guide, export, or credential belongs in a public repo.
+These instructions are for the package owner after completing a rights/licensing and privacy review. The package is now public at https://github.com/kalisurfer/professional-rewind under the [MIT License](LICENSE), with no deployment. Use these steps to publish a copy of your own. Design inspiration credit must remain intact. No real review content, personal voice guide, export, or credential belongs in a public repo.
 
 ## 1. Create an empty repository
 

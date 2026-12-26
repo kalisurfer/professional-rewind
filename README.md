@@ -1,6 +1,6 @@
 # Professional Rewind
 
-A reusable evidence-first workflow for a LinkedIn professional year-in-review graphic. The template and working renderer come from an approved design. Dynamic names, years, reporting dates, narratives and metric values are inputs. This package is a public-distribution candidate with synthetic examples only. Nothing has been published or deployed.
+A reusable evidence-first workflow for a LinkedIn professional year-in-review graphic. The template and working renderer come from an approved design. Dynamic names, years, reporting dates, narratives and metric values are inputs. This public package is released under the [MIT License](LICENSE) and includes synthetic examples only. Nothing has been deployed.
 
 ## Design credit
 
@@ -46,7 +46,7 @@ A user can optionally supply their own private voice guide. Private exports, evi
 
 ## Run a local demo
 
-From this package's directory, use Python 3.12 and install external dependencies as described in DEPENDENCIES.md. For a new environment:
+From this package's directory, use Python 3.11 or later (tested with 3.12) and install external dependencies as described in DEPENDENCIES.md. For a new environment:
 
 ```bash
 python3 -m venv .venv
@@ -110,8 +110,8 @@ python -m unittest discover -s tests -v
 
 The tests cover structure, missing or misdated followers, fabricated quote mismatch, editorial quotes, missing approval, changed content, synthetic labeling, variable layout, overlong text, full-year cutoff and both PNG dimensions. See TEST_RESULTS.md for results actually obtained during package creation.
 
-## Public distribution and future GitHub use
+## Public distribution
 
-See [PUBLISHING.md](PUBLISHING.md) for a step-by-step GitHub setup and push.
+See [PUBLISHING.md](PUBLISHING.md) for step-by-step instructions to publish a copy on GitHub.
 
-This is a portable, sanitized distribution candidate suitable for a future repository after a privacy, design rights and licensing review. No repository, publication, deployment, account integration or license grant was created. Before publishing, verify rights to redistribute the design and select licenses for the code and assets, inspect all files and history for private information, and test on your intended operating systems. Keep review data and personal voice guidance outside the reusable asset tree. Retain ATTRIBUTION.md, the README credit and the SVG credit metadata. Include the credit in captions or accompanying documentation when sharing a rendered PNG.
+This is a portable, sanitized package, published on GitHub under the [MIT License](LICENSE). No deployment or account integration was created. Attribution does not grant redistribution rights to the design. Before republishing, verify your rights to redistribute the design and the license terms for the code and assets, inspect all files and history for private information, and test on your intended operating systems. Keep review data and personal voice guidance outside the reusable asset tree. Retain ATTRIBUTION.md, the README credit and the SVG credit metadata. Include the credit in captions or accompanying documentation when sharing a rendered PNG.
