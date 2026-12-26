@@ -1,0 +1,4 @@
+post_id,post_url,published_at,authorship,post_text,reactions,comments,reposts_received,as_of,observed_at,source,notes
+synthetic-001,https://example.invalid/post-001,2030-04-18,original,"Our small usability experiment helped us identify a simpler first step.",24,4,1,2030-12-19,2030-12-19,Synthetic illustration,Not a real post
+synthetic-002,https://example.invalid/post-002,2030-09-12,original,"Today I facilitated a discussion with fellow learners about measuring outcomes.",19,3,0,2030-12-19,2030-12-19,Synthetic illustration,Not a real post
+synthetic-003,https://example.invalid/post-003,2030-10-02,outgoing_repost,,0,0,0,2030-12-19,2030-12-19,Synthetic illustration,Excluded from original-post scope; fictional row

@@ -1,0 +1,23 @@
+{
+  "data_kind": "synthetic",
+  "name": "Alex Example",
+  "year": "2030",
+  "reporting_cutoff": "2030-12-19",
+  "period": "YTD",
+  "vibe": ["Maker", "Learner", "Connector"],
+  "superpower": "Helping promising ideas become practical solutions",
+  "metrics": [
+    {"label": "posts", "display": "18", "provenance": "Synthetic demonstration value; no real account.", "as_of": "2030-12-19", "verification": "synthetic"},
+    {"label": "reactions", "display": "1,245", "provenance": "Synthetic demonstration value; no real account.", "as_of": "2030-12-19", "verification": "synthetic"},
+    {"label": "comments", "display": "194", "provenance": "Synthetic demonstration value; no real account.", "as_of": "2030-12-19", "verification": "synthetic"},
+    {"label": "reposts", "display": "16", "provenance": "Synthetic demonstration value; no real account.", "as_of": "2030-12-19", "verification": "synthetic"},
+    {"label": "followers", "display": "3,172", "provenance": "Synthetic demonstration value; no real account.", "as_of": "2030-12-19", "verification": "synthetic"}
+  ],
+  "quote_label": "Year in a Sentence",
+  "quote": "Small experiments helped turn thoughtful questions into meaningful progress.",
+  "quote_provenance": {"kind": "synthetic", "source": "Fictional editorial summary created for demonstration only; not a quotation."},
+  "narrative_provenance": {
+    "vibe": ["Synthetic description of building prototypes.", "Synthetic description of studying new methods.", "Synthetic description of connecting collaborators."],
+    "superpower": "Synthetic editorial summary, not evidence about a real person."
+  }
+}

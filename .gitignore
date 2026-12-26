@@ -1,0 +1,26 @@
+# Keep personal evidence and generated output outside any future repository.
+private/
+private-review/
+exports/
+evidence/
+output/
+rendered/
+content.json
+approval.json
+qa.json
+*voice-guide*
+*Voice-Guide*
+*.env
+.env*
+*.pem
+*.key
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Private completed voice guides; retain only the public fictional template.
+*voice_guide*
+*Voice_Guide*
+*VOICE_GUIDE*
+!examples/VOICE_GUIDE_TEMPLATE.md

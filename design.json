@@ -1,0 +1,66 @@
+{
+  "primary": "#F7F6FA",
+  "secondary": "#BEB8D0",
+  "font": "Liberation Sans",
+  "width": 1080,
+  "height": 1035,
+  "output": {
+    "standard": [
+      1080,
+      1035
+    ],
+    "high_resolution": [
+      2160,
+      2070
+    ]
+  },
+  "template_status": "frozen approved design, reusable text slots",
+  "template_file": "template.svg",
+  "template_sha256": "49be95de4b084c31105a07beda51a9629579367ebf8fac58bf5b0cade2ac0666",
+  "text_slots": [
+    "NAME",
+    "YEAR_SUFFIX",
+    "VIBE_LABEL",
+    "VIBE_1",
+    "VIBE_2",
+    "VIBE_3",
+    "SUPERPOWER_LABEL",
+    "SUPERPOWER_1",
+    "SUPERPOWER_2",
+    "SUPERPOWER_3",
+    "QUOTE_LABEL",
+    "QUOTE_1",
+    "QUOTE_2",
+    "QUOTE_3",
+    "QUOTE_4",
+    "POSTS_VALUE",
+    "POSTS_LABEL",
+    "REACTIONS_VALUE",
+    "REACTIONS_LABEL",
+    "COMMENTS_VALUE",
+    "COMMENTS_LABEL",
+    "REPOSTS_VALUE",
+    "REPOSTS_LABEL",
+    "FOLLOWERS_VALUE",
+    "FOLLOWERS_LABEL",
+    "FOOTER_LEFT",
+    "FOOTER_RIGHT"
+  ],
+  "fit": {
+    "panel_text_right": 1010,
+    "left_column_right": 525,
+    "footer_left_right": 555,
+    "header_gap": 15,
+    "metric_gap": 8,
+    "minimum_font_sizes": {
+      "title": 44,
+      "vibe": 42,
+      "body": 30,
+      "metric": 28,
+      "footer": 18
+    }
+  },
+  "render_engine": "Inkscape CLI",
+  "note": "All paths, rectangles, gradients, icons, baselines, typeface, hierarchy and export sizes are inherited from the approved graphic. Text wrapping, adjacent label positions and bounded font reduction are allowed only to fit approved input; failure to fit requires user-approved shortening.",
+  "design_attribution": "Inspired by Coauthor Studio’s LinkedIn Rewind, with credit to their team for the concept and visual direction. This is my own recreation, not an official Coauthor output."
+}
